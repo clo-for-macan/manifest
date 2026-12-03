@@ -165,7 +165,7 @@
   <project name="clo-for-giulia/penguin_packages_apps_Launcher3" path="packages/apps/Launcher3" remote="penguin" groups="local::penguin-forks" upstream="celerity" revision="70fdf37b140d85ee3a48a92db7425c25161c2459" />
   <project name="penguin_packages_apps_Settings" path="packages/apps/Settings" remote="macan-published" groups="local::penguin-forks" revision="23997f942be0625ce32458859b8ea23a9a00bc1f" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
   <project name="clo-for-giulia/penguin_packages_apps_ThemePicker" path="packages/apps/ThemePicker" remote="penguin" groups="local::penguin-forks" upstream="celerity" revision="b3f32f9fbc9f54ee3a16dc3db0eb1eff8d6f3938" />
-  <project name="penguin_vendor_aospa" path="vendor/aospa" remote="macan-published" groups="local::penguin-forks" revision="87421cd1c824b487622fda87acaf89a19d95f2c2" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17">
+  <project name="penguin_vendor_aospa" path="vendor/aospa" remote="macan-published" groups="local::penguin-forks" revision="ec07ed26f5600bba1b9fcfa34dbcbcac43ff6769" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17">
     <linkfile src="build.sh" dest="rom-build.sh" />
   </project>
   <project name="clo-for-giulia/penguin_vendor_google_pixel" path="vendor/google/pixel" remote="penguin" revision="ca87f1844bfa578d4a2bee8805f5af0fee7e68c4" groups="local::penguin-forks" clone-depth="1" upstream="calcite" />
@@ -1237,6 +1237,7 @@
     <linkfile src="nfc_system_product.mk" dest="vendor/qcom/defs/product-defs/system/nfc_system_product_stm.mk" />
   </project>
   <project name="proprietary_vendor_oneplus_macan" path="vendor/oneplus/macan" remote="macan-published" groups="local::macanc" revision="3cd2938e444b917db166daca4455342fff0bf12f" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
+  <project name="proprietary_vendor_oneplus_macan-camera" path="vendor/oneplus/macan-camera" remote="macan-published" revision="434c1bf7cc2756d0d4263363cd7ea85897303df8" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
   <project name="proprietary_vendor_oneplus_macanc" path="vendor/oneplus/macanc" remote="macan-published" groups="local::macanc" revision="50544c53142e6b3e14e7fe86cb5871db7d3b2c9d" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
   <project name="proprietary_vendor_oneplus_sm8850-common" path="vendor/oneplus/sm8850-common" remote="macan-published" groups="local::macanc" revision="4d64962309ac3020699e7491b00d8755bdca10f5" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
   <project name="proprietary_vendor_qcom_sdclang" path="vendor/qcom/sdclang" remote="blobs" revision="6362b7af73a7fda8b91d3e665424d3467dfde811" upstream="disabled" />

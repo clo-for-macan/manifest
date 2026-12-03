@@ -1237,6 +1237,7 @@
     <linkfile src="nfc_system_product.mk" dest="vendor/qcom/defs/product-defs/system/nfc_system_product_stm.mk" />
   </project>
   <project name="proprietary_vendor_oneplus_macan" path="vendor/oneplus/macan" remote="macan-published" groups="local::macanc" revision="refs/heads/penguin-17" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
+  <project name="proprietary_vendor_oneplus_macan-camera" path="vendor/oneplus/macan-camera" remote="macan-published" revision="refs/heads/penguin-17" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
   <project name="proprietary_vendor_oneplus_macanc" path="vendor/oneplus/macanc" remote="macan-published" groups="local::macanc" revision="refs/heads/penguin-17" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
   <project name="proprietary_vendor_oneplus_sm8850-common" path="vendor/oneplus/sm8850-common" remote="macan-published" groups="local::macanc" revision="refs/heads/penguin-17" upstream="refs/heads/penguin-17" dest-branch="refs/heads/penguin-17" />
   <project name="proprietary_vendor_qcom_sdclang" path="vendor/qcom/sdclang" remote="blobs" revision="disabled" />
